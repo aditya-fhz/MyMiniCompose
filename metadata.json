@@ -1,0 +1,6 @@
+{
+  "name": "MiniCompose",
+  "description": "Playground Jetpack Compose interaktif dengan lexer, parser, interpreter, dan renderer Compose native secara langsung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

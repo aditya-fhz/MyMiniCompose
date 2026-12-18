@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MiniCompose</string>
+    <string name="preview_title">Preview</string>
+    <string name="editor_title">Editor Kotlin/Compose</string>
+    <string name="status_live">Live</string>
+    <string name="status_last_valid">Menampilkan preview valid terakhir</string>
+    <string name="status_waiting">Memproses…</string>
+    <string name="reset_state">Reset state</string>
+    <string name="example_counter">Counter</string>
+    <string name="example_form">Form</string>
+    <string name="example_card_slider">Card &amp; Slider</string>
+    <string name="error_header">Error</string>
+    <string name="error_dismiss_cd">Tutup pesan error</string>
+    <string name="empty_preview">Tulis fungsi @Composable fun App() di editor untuk melihat preview.</string>
+    <string name="editor_cd">Editor kode Jetpack Compose</string>
+    <string name="reset_state_cd">Reset semua state preview</string>
+</resources>
